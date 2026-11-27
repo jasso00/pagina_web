@@ -1,17 +1,12 @@
-<!DOCTYPE html>
 <html>
-
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Portafolio de David Jasso</title>
     <link rel="stylesheet" href="./style/main_stilos.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body style="background-color:#121212">
-
     <section class="presentacion">
         <h1 class="titulo_presentacion">
             Hola, mi nombre es David Jasso
@@ -20,7 +15,6 @@
             Ing. Sistemas computacionales
         </h2>
     </section>
-
     <section class="text-presentacion">
         <img class="img_escudo_ipn" src="./imagenes/escudos/ipn.jpg" alt="Foto de David Jasso">
         <img class="img_escudo_esime" src="./imagenes/escudos/esime.jpg" alt="Foto de David Jasso">
@@ -28,7 +22,6 @@
             Soy egresado de la carrera de Ingenieria en Sistemas Computacionales en la ESIME Culhuacan del Instituto
             Politecnico Nacional.
         </p>
-        
         <p class="descripcion_presentacion">
             Me gusta programar en varios lenguajes, entre ellos Python, JavaScript y C++.
         </p>
@@ -37,7 +30,6 @@
             nuevas tecnologias y trabajar en proyectos personales.
         </p>
     </section>
-
     <div class="container text-center">
         <div class="row">
             <div class="col">
@@ -121,8 +113,6 @@
         </div>
     </div>
     </div>
-
-    
 </body>
 <script>
   setInterval(() => {
@@ -145,5 +135,4 @@
         </a>
     </section>
 </footer>
-
 </html>
